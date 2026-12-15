@@ -11,12 +11,17 @@ return new class extends Migration
      *
      * @return void
      */
-    public function up()
-    {
-        Schema::table('user_track_events', function (Blueprint $table) {
-            $table->timestamps(); // Adds created_at and updated_at columns
-        });
-    }
+   public function up(): void
+{
+    Schema::table('user_track_events', function (Blueprint $table) {
+        if (!Schema::hasColumn('user_track_events', 'created_at')) {
+            $table->timestamp('created_at')->nullable();
+        }
+        if (!Schema::hasColumn('user_track_events', 'updated_at')) {
+            $table->timestamp('updated_at')->nullable();
+        }
+    });
+}
 
     /**
      * Reverse the migrations.
