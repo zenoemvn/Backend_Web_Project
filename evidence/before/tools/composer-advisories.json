@@ -1,0 +1,719 @@
+{
+  "checked_packages": 111,
+  "advisories": [
+    {
+      "package": "laravel/framework",
+      "installed": "v11.37.0",
+      "dev": false,
+      "advisory": "CVE-2025-27515",
+      "title": "Laravel has a File Validation Bypass",
+      "cve": "CVE-2025-27515",
+      "link": "https://github.com/laravel/framework/security/advisories/GHSA-78fx-h6xr-vch4",
+      "affected": [
+        ">=11.0.0",
+        "<11.44.1"
+      ],
+      "branch": "11.x"
+    },
+    {
+      "package": "laravel/framework",
+      "installed": "v11.37.0",
+      "dev": false,
+      "advisory": "CVE-2026-114509",
+      "title": "Token-based API guard Auth Bypass",
+      "cve": "CVE-2026-114509",
+      "link": "https://github.com/laravel/framework/security/advisories/GHSA-f9x3-7vq9-cph6",
+      "affected": [
+        ">=11.0.0",
+        "<11.56.1"
+      ],
+      "branch": "11.x"
+    },
+    {
+      "package": "laravel/framework",
+      "installed": "v11.37.0",
+      "dev": false,
+      "advisory": "CVE-2026-48019",
+      "title": "Laravel CRLF injection in default email rule",
+      "cve": "CVE-2026-48019",
+      "link": "https://github.com/laravel/framework/security/advisories/GHSA-5vg9-5847-vvmq",
+      "affected": [
+        ">=11.0.0",
+        "<12.0.0"
+      ],
+      "branch": "11.x"
+    },
+    {
+      "package": "symfony/error-handler",
+      "installed": "v7.2.1",
+      "dev": false,
+      "advisory": "CVE-2026-149630",
+      "title": "CVE-2026-149630: \"{exception}\" in Exception Messages Makes ErrorListener and ErrorHandler Log the Whole Exception Once per Occurrence",
+      "cve": "CVE-2026-149630",
+      "link": "https://symfony.com/cve-2026-149630",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2025-64500",
+      "title": "CVE-2025-64500: Incorrect parsing of PATH_INFO can lead to limited authorization bypass",
+      "cve": "CVE-2025-64500",
+      "link": "https://symfony.com/blog/cve-2025-64500-incorrect-parsing-of-path-info-can-lead-to-limited-authorization-bypass",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-108082",
+      "title": "CVE-2026-108082: ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Request Header",
+      "cve": "CVE-2026-108082",
+      "link": "https://symfony.com/cve-2026-108082",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-118514",
+      "title": "CVE-2026-118514: HEAD Requests Bypass the methods Option of security.access_control Rules and Firewalls: Incomplete Fix for CVE-2026-45075",
+      "cve": "CVE-2026-118514",
+      "link": "https://symfony.com/cve-2026-118514",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-121619",
+      "title": "The \"private_ranges\" Trusted Proxies Shortcut Trusts Clients Presenting an IPv4-Mapped, 6to4, Teredo or NAT64 Address as Reverse Proxies",
+      "cve": "CVE-2026-121619",
+      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-133748",
+      "title": "CVE-2026-133748: NoPrivateNetworkHttpClient With Custom Subnets Lets IPv4-Mapped Addresses Through",
+      "cve": "CVE-2026-133748",
+      "link": "https://symfony.com/cve-2026-133748",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-135802",
+      "title": "CVE-2026-135802: Generated URLs Can Point to a Host Chosen by the Client",
+      "cve": "CVE-2026-135802",
+      "link": "https://symfony.com/cve-2026-135802",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149601",
+      "title": "CVE-2026-149601: Session Handlers That Don't Lock Let a Concurrent Request Recreate a Session Destroyed by a Logout",
+      "cve": "CVE-2026-149601",
+      "link": "https://symfony.com/cve-2026-149601",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149602",
+      "title": "CVE-2026-149602: Malformed or Long Values in a Trusted Forwarded Header Let Clients Choose Their IP",
+      "cve": "CVE-2026-149602",
+      "link": "https://symfony.com/cve-2026-149602",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149603",
+      "title": "CVE-2026-149603: Crafted Multipart Requests Make FileBag Create Uploaded Files That Point to Any Server File",
+      "cve": "CVE-2026-149603",
+      "link": "https://symfony.com/cve-2026-149603",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149622",
+      "title": "CVE-2026-149622: Trusted Forwarded Headers Sent on Several Lines Let Clients Choose Their IP",
+      "cve": "CVE-2026-149622",
+      "link": "https://symfony.com/cve-2026-149622",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149628",
+      "title": "CVE-2026-149628: Parameter Names That PHP Reads Differently Let Clients Change URIs Signed by UriSigner",
+      "cve": "CVE-2026-149628",
+      "link": "https://symfony.com/cve-2026-149628",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-150267",
+      "title": "CVE-2026-150267: Sessions Encrypted with SodiumMarshaller Are Stored in Plaintext When PHP Only Updates Their Timestamp",
+      "cve": "CVE-2026-150267",
+      "link": "https://symfony.com/cve-2026-150267",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-151222",
+      "title": "CVE-2026-151222: Query Strings That PHP and Request::getUri() Read Differently Let Clients Poison the HttpCache Entry of Another URL",
+      "cve": "CVE-2026-151222",
+      "link": "https://symfony.com/cve-2026-151222",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-151726",
+      "title": "CVE-2026-151726: PdoSessionHandler Drops the TLS Options of PostgreSQL URLs, Sending the Password in Clear to an Attacker on the Network Path",
+      "cve": "CVE-2026-151726",
+      "link": "https://symfony.com/cve-2026-151726",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-foundation",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-48736",
+      "title": "CVE-2026-48736: IpUtils::PRIVATE_SUBNETS Omits IPv6 Transition Forms (6to4, NAT64, Teredo, IPv4-compatible): SSRF Bypass in NoPrivateNetworkHttpClient",
+      "cve": "CVE-2026-48736",
+      "link": "https://symfony.com/cve-2026-48736",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-kernel",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-123339",
+      "title": "Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request",
+      "cve": "CVE-2026-123339",
+      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-wg5q-m2ww-f3c9",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-kernel",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-133743",
+      "title": "CVE-2026-133743: Inline Fragments Let Untrusted Forwarded Headers Change the URLs of asset() and absolute_url(): Incomplete Fix for CVE-2026-123339",
+      "cve": "CVE-2026-133743",
+      "link": "https://symfony.com/cve-2026-133743",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-kernel",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149617",
+      "title": "CVE-2026-149617: HttpCache Processes ESI Tags Found in CDATA Sections, Letting Clients Exhaust the Server or Inject Markup",
+      "cve": "CVE-2026-149617",
+      "link": "https://symfony.com/cve-2026-149617",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-kernel",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149618",
+      "title": "CVE-2026-149618: HttpCache's default_ttl Option Makes Responses Marked Private Public and Serves Them to Other Clients",
+      "cve": "CVE-2026-149618",
+      "link": "https://symfony.com/cve-2026-149618",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-kernel",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149623",
+      "title": "CVE-2026-149623: Conditional Requests of a Client Make HttpCache Serve an Outdated Response to Everyone",
+      "cve": "CVE-2026-149623",
+      "link": "https://symfony.com/cve-2026-149623",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-kernel",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149630",
+      "title": "CVE-2026-149630: \"{exception}\" in Exception Messages Makes ErrorListener and ErrorHandler Log the Whole Exception Once per Occurrence",
+      "cve": "CVE-2026-149630",
+      "link": "https://symfony.com/cve-2026-149630",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-kernel",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149636",
+      "title": "CVE-2026-149636: Malformed Payloads Exhaust the Memory While the Serializer Collects Denormalization Errors",
+      "cve": "CVE-2026-149636",
+      "link": "https://symfony.com/cve-2026-149636",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/http-kernel",
+      "installed": "v7.2.2",
+      "dev": false,
+      "advisory": "CVE-2026-149646",
+      "title": "CVE-2026-149646: Colliding xxh128 Digests Let One Response Body Replace the Body of Another URL in the HttpCache Store",
+      "cve": "CVE-2026-149646",
+      "link": "https://symfony.com/cve-2026-149646",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/mailer",
+      "installed": "v7.2.0",
+      "dev": false,
+      "advisory": "CVE-2026-149610",
+      "title": "CVE-2026-149610: Bare Line Feeds in Messages Let SmtpTransport Send Content as SMTP Commands",
+      "cve": "CVE-2026-149610",
+      "link": "https://symfony.com/cve-2026-149610",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/mailer",
+      "installed": "v7.2.0",
+      "dev": false,
+      "advisory": "CVE-2026-45068",
+      "title": "CVE-2026-45068: Argument Injection in SendmailTransport via Dash-Prefixed Recipient Address",
+      "cve": "CVE-2026-45068",
+      "link": "https://symfony.com/cve-2026-45068",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/mime",
+      "installed": "v7.2.1",
+      "dev": false,
+      "advisory": "CVE-2026-149604",
+      "title": "CVE-2026-149604: Invalid UTF-8 in an Email Header Makes Mime Exhaust the Memory of the Process",
+      "cve": "CVE-2026-149604",
+      "link": "https://symfony.com/cve-2026-149604",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/mime",
+      "installed": "v7.2.1",
+      "dev": false,
+      "advisory": "CVE-2026-149605",
+      "title": "CVE-2026-149605: Crafted Display Names Make Mime Backtrack for Seconds When Rendering an Email",
+      "cve": "CVE-2026-149605",
+      "link": "https://symfony.com/cve-2026-149605",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/mime",
+      "installed": "v7.2.1",
+      "dev": false,
+      "advisory": "CVE-2026-149606",
+      "title": "CVE-2026-149606: Long Runs of White Space in Email Headers Make Mime Take Quadratic Time",
+      "cve": "CVE-2026-149606",
+      "link": "https://symfony.com/cve-2026-149606",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/mime",
+      "installed": "v7.2.1",
+      "dev": false,
+      "advisory": "CVE-2026-149607",
+      "title": "CVE-2026-149607: Mime Sends Emails to Another Domain When a Valid Address Has Angle Brackets in Its Local Part",
+      "cve": "CVE-2026-149607",
+      "link": "https://symfony.com/cve-2026-149607",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/mime",
+      "installed": "v7.2.1",
+      "dev": false,
+      "advisory": "CVE-2026-149608",
+      "title": "CVE-2026-149608: DkimSigner Doesn't Sign the Headers of the Body Part, Letting Recipients Change What a Signed Email Shows",
+      "cve": "CVE-2026-149608",
+      "link": "https://symfony.com/cve-2026-149608",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/mime",
+      "installed": "v7.2.1",
+      "dev": false,
+      "advisory": "CVE-2026-45067",
+      "title": "CVE-2026-45067: Email Header / SMTP Command Injection via CRLF in Symfony\\Component\\Mime\\Address",
+      "cve": "CVE-2026-45067",
+      "link": "https://symfony.com/cve-2026-45067",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/mime",
+      "installed": "v7.2.1",
+      "dev": false,
+      "advisory": "CVE-2026-45070",
+      "title": "CVE-2026-45070: Email Header Injection via Non-Token Characters in Mime Parameter Names",
+      "cve": "CVE-2026-45070",
+      "link": "https://symfony.com/cve-2026-45070",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/polyfill-intl-idn",
+      "installed": "v1.31.0",
+      "dev": false,
+      "advisory": "CVE-2026-46644",
+      "title": "CVE-2026-46644: symfony/polyfill-intl-idn accepts xn-- labels whose Punycode payload decodes to ASCII-only: insecure equivalence",
+      "cve": "CVE-2026-46644",
+      "link": "https://symfony.com/cve-2026-46644",
+      "affected": [
+        ">=1.17.1",
+        "<1.38.1"
+      ],
+      "branch": "1.x"
+    },
+    {
+      "package": "symfony/routing",
+      "installed": "v7.2.0",
+      "dev": false,
+      "advisory": "CVE-2026-118516",
+      "title": "CVE-2026-118516: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
+      "cve": "CVE-2026-118516",
+      "link": "https://symfony.com/cve-2026-118516",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/routing",
+      "installed": "v7.2.0",
+      "dev": false,
+      "advisory": "CVE-2026-133746",
+      "title": "CVE-2026-133746: UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065",
+      "cve": "CVE-2026-133746",
+      "link": "https://symfony.com/cve-2026-133746",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/routing",
+      "installed": "v7.2.0",
+      "dev": false,
+      "advisory": "CVE-2026-133754",
+      "title": "CVE-2026-133754: UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host",
+      "cve": "CVE-2026-133754",
+      "link": "https://symfony.com/cve-2026-133754",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/routing",
+      "installed": "v7.2.0",
+      "dev": false,
+      "advisory": "CVE-2026-149619",
+      "title": "CVE-2026-149619: Routes Made Only of Optional Variables Match URLs With an Empty First Segment, Bypassing access_control Rules",
+      "cve": "CVE-2026-149619",
+      "link": "https://symfony.com/cve-2026-149619",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/routing",
+      "installed": "v7.2.0",
+      "dev": false,
+      "advisory": "CVE-2026-149620",
+      "title": "CVE-2026-149620: Localized Routes Spelled With {!_locale} Match Any Locale, Bypassing access_control Rules",
+      "cve": "CVE-2026-149620",
+      "link": "https://symfony.com/cve-2026-149620",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/routing",
+      "installed": "v7.2.0",
+      "dev": false,
+      "advisory": "CVE-2026-149621",
+      "title": "CVE-2026-149621: RedirectController Lets the Kept Query String Choose the Host of the Redirection: Incomplete Fix for CVE-2026-133754",
+      "cve": "CVE-2026-149621",
+      "link": "https://symfony.com/cve-2026-149621",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/routing",
+      "installed": "v7.2.0",
+      "dev": false,
+      "advisory": "CVE-2026-45065",
+      "title": "CVE-2026-45065: UrlGenerator Route-Requirement Bypass via Unanchored Regex Alternation \u2192 Off-Site //host URL Injection",
+      "cve": "CVE-2026-45065",
+      "link": "https://symfony.com/cve-2026-45065",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/routing",
+      "installed": "v7.2.0",
+      "dev": false,
+      "advisory": "CVE-2026-48784",
+      "title": "CVE-2026-48784: UrlGenerator Dot-Segment Encoding Skips Every Other Chained `../` or `./` \u2192 Generated URL Collapses Off-Route Under RFC 3986 Normalization",
+      "cve": "CVE-2026-48784",
+      "link": "https://symfony.com/cve-2026-48784",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "phpunit/phpunit",
+      "installed": "11.5.2",
+      "dev": true,
+      "advisory": "CVE-2026-24765",
+      "title": "Unsafe Deserialization in PHPT Code Coverage Handling",
+      "cve": "CVE-2026-24765",
+      "link": "https://github.com/sebastianbergmann/phpunit/security/advisories/GHSA-vvj3-c3rp-c85p",
+      "affected": [
+        ">=11.0.0",
+        "<11.5.50"
+      ],
+      "branch": "11.5.x"
+    },
+    {
+      "package": "symfony/yaml",
+      "installed": "v7.2.0",
+      "dev": true,
+      "advisory": "CVE-2026-109413",
+      "title": "CVE-2026-109413: Unbounded Recursion in the YAML Inline Lexer Lets a Single Document Crash the Process",
+      "cve": "CVE-2026-109413",
+      "link": "https://symfony.com/cve-2026-109413",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/yaml",
+      "installed": "v7.2.0",
+      "dev": true,
+      "advisory": "CVE-2026-123792",
+      "title": "Exponential and Quadratic Parse Times in the YAML Parser Let a Single Document Hold a Process",
+      "cve": "CVE-2026-123792",
+      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-hwfg-qwvh-2wfx",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/yaml",
+      "installed": "v7.2.0",
+      "dev": true,
+      "advisory": "CVE-2026-45133",
+      "title": "CVE-2026-45133: YAML Parser Stack Exhaustion via Unbounded Recursion in Nested Blocks, Sequences, and Mappings",
+      "cve": "CVE-2026-45133",
+      "link": "https://symfony.com/cve-2026-45133",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/yaml",
+      "installed": "v7.2.0",
+      "dev": true,
+      "advisory": "CVE-2026-45304",
+      "title": "CVE-2026-45304: YAML Parser Exponential Memory Allocation via Recursive Collection-Alias Expansion (\"Billion Laughs\")",
+      "cve": "CVE-2026-45304",
+      "link": "https://symfony.com/cve-2026-45304",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    },
+    {
+      "package": "symfony/yaml",
+      "installed": "v7.2.0",
+      "dev": true,
+      "advisory": "CVE-2026-45305",
+      "title": "CVE-2026-45305: YAML Parser ReDoS via Catastrophic Backtracking in Parser::cleanup() Regex",
+      "cve": "CVE-2026-45305",
+      "link": "https://symfony.com/cve-2026-45305",
+      "affected": [
+        ">=7.2.0",
+        "<7.3.0"
+      ],
+      "branch": "7.2.x"
+    }
+  ]
+}
