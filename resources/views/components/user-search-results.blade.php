@@ -10,7 +10,6 @@
                     <div class="flex items-center justify-between">
                         <div>
                             <p class="text-sm font-medium text-gray-900">{{ $user->name }}</p>
-                            <p class="text-sm text-gray-500">{{ $user->email }}</p>
                         </div>
                         <a href="{{ route('profile.show', $user->id) }}" class="text-blue-600 hover:text-blue-800">
                             View Profile

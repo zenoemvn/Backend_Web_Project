@@ -91,7 +91,9 @@ Route::middleware(['auth'])->group(function () {
 // View Profile Route
 Route::get('/users/{id}/profile', [UserController::class, 'show'])->name('profile.show');
 
-Route::get('/users/search', [UserController::class, 'search'])->name('users.search');
+Route::get('/users/search', [UserController::class, 'search'])
+    ->middleware(['auth', 'throttle:30,1'])
+    ->name('users.search');
     
 
 

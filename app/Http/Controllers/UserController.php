@@ -10,17 +10,20 @@ class UserController extends Controller
     // Search method
     public function search(Request $request)
     {
-        $query = $request->input('query');
+        $validated = $request->validate([
+            'query' => 'required|string|min:2|max:50',
+        ]);
 
-        // Search users by name or email
-        $users = User::where('name', 'LIKE', "%{$query}%")
-                     ->orWhere('email', 'LIKE', "%{$query}%")
-                     ->get();
+        // Search by name only and return only the public columns (V3).
+        $users = User::select('id', 'name', 'username', 'image')
+            ->where('name', 'LIKE', '%' . $validated['query'] . '%')
+            ->orderBy('name')
+            ->limit(20)
+            ->get();
 
-         // Pass users to the view
         return view('dashboard', compact('users'));
-
     }
+
     public function show($id)
     {
         $user = User::findOrFail($id);
