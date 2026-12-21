@@ -4,4 +4,4 @@ Security: 0 vulnerabilities (A), 0 security hotspots
 Reliability: 7 bugs (C) - all Web:InputWithoutLabelCheck (accessibility, missing label/id)
 Maintainability: 1 code smell (A) - Web:S6853 input-label.blade.php:3
 Duplications: 0.9%
-None of F1-F10 from the manual review (Ch.7) was reported.
+None of V1-V10 from the manual review (Ch.7) was reported.
