@@ -20,8 +20,9 @@ class SecurityLoggingTest extends TestCase
     {
         parent::setUp();
 
-        $this->logFile = storage_path('logs/security-test.log');
-        File::delete($this->logFile);
+        // A unique file per test: on Windows a log file that the previous test
+        // still holds open cannot be deleted and recreated immediately.
+        $this->logFile = storage_path('logs/security-test-' . uniqid() . '.log');
         config(['logging.channels.security' => [
             'driver' => 'single',
             'path' => $this->logFile,
@@ -31,8 +32,8 @@ class SecurityLoggingTest extends TestCase
 
     protected function tearDown(): void
     {
-        File::delete($this->logFile);
         parent::tearDown();
+        @unlink($this->logFile);
     }
 
     public function test_failed_login_is_logged(): void
@@ -49,7 +50,9 @@ class SecurityLoggingTest extends TestCase
         $admin = User::factory()->create(['usertype' => 'admin']);
         $user = User::factory()->create(['usertype' => 'user']);
 
-        $this->actingAs($admin)->post("/admin/edit-users/{$user->id}", ['usertype' => 'admin']);
+        $this->actingAs($admin)
+            ->post("/admin/edit-users/{$user->id}", ['usertype' => 'admin'])
+            ->assertRedirect();
 
         $log = File::get($this->logFile);
         $this->assertStringContainsString('Role changed', $log);
