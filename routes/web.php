@@ -121,7 +121,9 @@ Route::middleware(['auth', 'admin'])->group(function () {
 use App\Http\Controllers\ContactController;
 
 Route::get('/contact', [ContactController::class, 'show'])->name('contact.show');
-Route::post('/contact', [ContactController::class, 'send'])->name('contact.send');
+Route::post('/contact', [ContactController::class, 'send'])
+    ->middleware('throttle:5,1')
+    ->name('contact.send');
 
 
 
