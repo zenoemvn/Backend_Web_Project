@@ -1,0 +1,51 @@
+
+   PASS  Tests\Unit\ExampleTest
+  PASS that true is true                                                                                                                                                0.01s  
+
+   PASS  Tests\Feature\Auth\AuthenticationTest
+  PASS login screen can be rendered                                                                                                                                     0.48s  
+  PASS users can authenticate using the login screen                                                                                                                    0.12s  
+  PASS users can not authenticate with invalid password                                                                                                                 0.25s  
+  PASS users can logout                                                                                                                                                 0.05s  
+
+   PASS  Tests\Feature\Auth\EmailVerificationTest
+  PASS email verification screen can be rendered                                                                                                                        0.06s  
+  PASS email can be verified                                                                                                                                            0.06s  
+  PASS email is not verified with invalid hash                                                                                                                          0.04s  
+
+   PASS  Tests\Feature\Auth\PasswordConfirmationTest
+  PASS confirm password screen can be rendered                                                                                                                          0.03s  
+  PASS password can be confirmed                                                                                                                                        0.03s  
+  PASS password is not confirmed with invalid password                                                                                                                  0.24s  
+
+   PASS  Tests\Feature\Auth\PasswordResetTest
+  PASS reset password link screen can be rendered                                                                                                                       0.05s  
+  PASS reset password link can be requested                                                                                                                             0.07s  
+  PASS reset password screen can be rendered                                                                                                                            0.06s  
+  PASS password can be reset with valid token                                                                                                                           0.08s  
+
+   PASS  Tests\Feature\Auth\PasswordUpdateTest
+  PASS password can be updated                                                                                                                                          0.05s  
+  PASS correct password must be provided to update password                                                                                                             0.03s  
+
+   PASS  Tests\Feature\Auth\RegistrationTest
+  PASS registration screen can be rendered                                                                                                                              0.04s  
+  PASS new users can register                                                                                                                                           0.03s  
+
+   PASS  Tests\Feature\CommentAuthTest
+  PASS guest cannot comment                                                                                                                                             0.03s  
+  PASS logged in user can comment                                                                                                                                       0.03s  
+
+   PASS  Tests\Feature\ExampleTest
+  PASS the application returns a successful response                                                                                                                    0.04s  
+
+   PASS  Tests\Feature\ProfileTest
+  PASS profile page is displayed                                                                                                                                        0.09s  
+  PASS profile information can be updated                                                                                                                               0.04s  
+  PASS email verification status is unchanged when the email address is unchanged                                                                                       0.04s  
+  PASS user can delete their account                                                                                                                                    0.03s  
+  PASS correct password must be provided to delete account                                                                                                              0.04s  
+
+  Tests:    27 passed (66 assertions)
+  Duration: 2.48s
+
