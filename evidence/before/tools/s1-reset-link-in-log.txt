@@ -1,0 +1,10 @@
+[2026-12-21 10:08:30] local.DEBUG: From: Laravel <hello@example.com>
+To: pentest.regular@example.test
+Subject: Reset Password Notification
+MIME-Version: 1.0
+Date: Mon, 21 Dec 2026 10:08:30 +0000
+Message-ID: <4c91f15c16cb53952b11af49602a6acb@example.com>
+Content-Type: multipart/alternative; boundary=7SbVDIVP
+
+--7SbVDIVP
+http://127.0.0.1:8000/reset-password/31e5ef...REDACTED?email=pentest.regular%40example.test
