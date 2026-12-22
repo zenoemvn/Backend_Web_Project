@@ -108,6 +108,9 @@ return [
     |
     */
 
+    // Recipient of contact form messages (V9)
+    'admin_address' => env('MAIL_ADMIN_ADDRESS', 'admin@example.com'),
+
     'from' => [
         'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
         'name' => env('MAIL_FROM_NAME', 'Example'),
