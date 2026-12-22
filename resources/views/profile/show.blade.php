@@ -19,6 +19,7 @@
         </p>
     </header>
 
+    @if($isOwner)
     <form method="post" action="{{ route('profile.update') }}" class="mt-6 space-y-6" enctype="multipart/form-data">
         @csrf
         @method('patch')
@@ -134,6 +135,21 @@
             </div>
         @endif
     </form>
+    @else
+    {{-- Public view: only the fields a visitor needs (V2). No e-mail, no birthday, no edit form. --}}
+    <div class="mt-6 space-y-2">
+        @if($user->image)
+            <img src="{{ asset('storage/' . $user->image) }}" alt="Profile Image" class="h-20 w-20 rounded object-cover">
+        @endif
+        <p class="text-lg font-medium text-gray-900">{{ $user->name }}</p>
+        @if($user->username)
+            <p class="text-sm text-gray-600">{{ '@' . $user->username }}</p>
+        @endif
+        @if($user->aboutme)
+            <p class="text-gray-800">{{ $user->aboutme }}</p>
+        @endif
+    </div>
+    @endif
     
     <h2>Public Messages</h2>
 
