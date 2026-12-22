@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Http\Requests\ProfileUpdateRequest;
+use App\Support\SecurityLog;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
@@ -55,6 +56,8 @@ class ProfileController extends Controller
         ]);
 
         $user = $request->user();
+
+        SecurityLog::record('Account deleted', ['target_user_id' => $user->id], 'warning');
 
         Auth::logout();
 

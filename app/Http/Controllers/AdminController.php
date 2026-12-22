@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\User;
 use Illuminate\Http\Request;
+use App\Support\SecurityLog;
 use Illuminate\Support\Facades\Hash;
 
 class AdminController extends Controller
@@ -21,8 +22,15 @@ class AdminController extends Controller
             'usertype' => 'required|in:user,admin',
         ]);
 
+        $oldRole = $user->usertype;
         $user->usertype = $request->usertype;
         $user->save();
+
+        SecurityLog::record('Role changed', [
+            'target_user_id' => $user->id,
+            'from' => $oldRole,
+            'to' => $user->usertype,
+        ], 'warning');
 
         return redirect()
             ->route('admin.editusers')
@@ -45,6 +53,11 @@ class AdminController extends Controller
         $user->password = Hash::make($validated['password']); // important: hash the password
         $user->usertype = $validated['usertype'];
         $user->save();
+
+        SecurityLog::record('User created by admin', [
+            'target_user_id' => $user->id,
+            'role' => $user->usertype,
+        ], 'warning');
 
         return redirect()
             ->route('admin.editusers')
