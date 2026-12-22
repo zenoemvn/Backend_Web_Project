@@ -27,15 +27,15 @@ Route::middleware('auth')->group(function () {
 });
 
 Route::get('/admin/edit-users', [AdminController::class, 'editUsers'])
-    ->middleware('auth') // or 'admin' middleware if you have one
+    ->middleware(['auth', 'admin'])
     ->name('admin.editusers');
 
 Route::post('/admin/edit-users/{user}', [AdminController::class, 'updateUser'])
-    ->middleware('auth') // or 'admin'
+    ->middleware(['auth', 'admin'])
     ->name('admin.updateUser');
 
 Route::post('/admin/create-user', [AdminController::class, 'storeUser'])
-    ->middleware('auth')
+    ->middleware(['auth', 'admin'])
     ->name('admin.storeUser');    
 
 
