@@ -57,7 +57,9 @@ Route::middleware(['auth', 'admin'])->group(function () {
     Route::put('/admin/news/{news}', [NewsController::class, 'update'])->name('admin.news.update');
     Route::delete('/admin/news/{news}', [NewsController::class, 'destroy'])->name('admin.news.destroy');
 });
-Route::post('/news/{news}/comments', [NewsController::class, 'addComment'])->name('news.addComment');
+Route::post('/news/{news}/comments', [NewsController::class, 'addComment'])
+    ->middleware(['auth', 'throttle:10,1'])
+    ->name('news.addComment');
 
     
     Route::get('/news', [NewsController::class, 'publicIndex'])->name('news.public');
